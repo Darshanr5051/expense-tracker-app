@@ -6,6 +6,10 @@ Know where your money goes. An Android app for recording what you spend, made by
 
 Needs Android 8 or newer. The file is about 20 MB.
 
+See how it works in 53 seconds:
+
+https://github.com/user-attachments/assets/a89f0822-6453-400b-a156-47f91f5f1f0d
+
 ## What it does
 
 - **Shared bills:** open a bill in Zomato, Amazon or Google Pay, tap Share and choose Expense Tracker. It fills in the details. You check them and save.
