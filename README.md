@@ -13,7 +13,7 @@ https://github.com/user-attachments/assets/a89f0822-6453-400b-a156-47f91f5f1f0d
 ## What it does
 
 - **Shared bills:** open a bill in Zomato, Amazon or Google Pay, tap Share and choose Expense Tracker. It fills in the details. You check them and save.
-- **Spending:** see today, this week, this month and each category.
+- **Spending:** see today, this week, this month, this year or all time, and each category.
 - **Budgets:** set a monthly limit and see a warning at 80%.
 - **Reminders:** for rent, EMIs, subscriptions and credit card bills.
 - **Privacy:** the app has no internet access, and you can lock it with your fingerprint or phone PIN.
